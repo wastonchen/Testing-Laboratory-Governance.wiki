@@ -34,6 +34,7 @@ Remove/Offboarding & Termination
 The framework prioritizes consumer safety risk mitigation, consistent decision-making, and procedural fairness for laboratory partners, aligned with cross-border e-commerce product compliance requirements.
 
 1. Incident Risk Classification (4-Tier Matrix)
+
 Tier 1 – Minor Incident
 Low risk, isolated administrative error, no impact on test validity or consumer safety.
 Examples: Typo in test report, minor formatting error, delayed document submission without deadline violation.
