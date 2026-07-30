@@ -14,11 +14,11 @@ Technical communication,
 Laboratory Partner Governance Framework
 0, Biz Need, Partener Strategy
 1. Partner Qualification
-2, Test Lab Onboarding
 > ISO/IEC 17025 Assessment
 > Technical Capability
 > Capacity Assessment
 > Business Due Diligence
+2, Test Lab Onboarding
 3. Performance Management
 4. Risk Monitoring
 5. Event Investigation and CAPA,Suspension & Recovery Decision Board
