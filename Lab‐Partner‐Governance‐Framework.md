@@ -12,7 +12,7 @@ Technical communication,
 
 
 ## Laboratory Partner Governance Framework:
-0. [Biz Need Partener Strategy](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M1%E2%80%90Biz-Need-Partener-Strategy)
+0. [Biz Need Partener Strategy](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M0%E2%80%90Biz-Need-Partener-Strategy)
 1. Partner Qualification
 > ISO/IEC 17025 Assessment
 > Technical Capability
