@@ -2,13 +2,13 @@ Welcome to the Testing-Laboratory-Governance wiki!
 
 This type of repository showcases skills that go beyond laboratory operations:
 
-Risk management
-Supplier governance
-Program management
-Process standardization
-KPI design
-Decision frameworks
-Technical communication
+Risk management,
+Supplier governance,
+Program management,
+Process standardization,
+KPI design,
+Decision frameworks,
+Technical communication,
 
 
 Laboratory Partner Governance Framework
