@@ -18,8 +18,8 @@ Technical communication,
 > Technical Capability
 > Capacity Assessment
 > Business Due Diligence
-2. [Test Lab Onboarding](url)
-3. [Performance Management](url)
+2. [Test Lab Onboarding](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M2-%E2%80%93-Partner-Onboarding)
+3. [Performance Management](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M3-%E2%80%93-Performance-Management)
 4. [Risk Monitoring](url)
 5. [Event Investigation and CAPA,Suspension & Recovery Decision Board](url)
 6. [Approved Lab Pool KPI Dashboard and Analytics](url)
