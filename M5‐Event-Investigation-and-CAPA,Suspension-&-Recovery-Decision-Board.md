@@ -1,6 +1,6 @@
-This is one of the strongest modules because it shows you know how to respond when something goes wrong.
+This is one of the strongest modules because it shows you know how to respond when something goes wrong. 
 
-Risk Event
+Risk Event(market recall triggers/false reports/out of scope/test failures)
 
 ↓
 
