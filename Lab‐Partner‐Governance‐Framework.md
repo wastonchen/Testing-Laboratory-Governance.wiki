@@ -21,7 +21,7 @@ Technical communication,
 2. [Test Lab Onboarding](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M2-%E2%80%93-Partner-Onboarding)
 3. [Performance Management](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M3-%E2%80%93-Performance-Management)
 4. [Risk Monitoring](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M4-%E2%80%93-Risk-Monitoring)
-5. [Event Investigation and CAPA,Suspension & Recovery Decision Board](url)
+5. [Event Investigation and CAPA,Suspension & Recovery Decision Board](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M5%E2%80%90Event-Investigation-and-CAPA,Suspension-&-Recovery-Decision-Board)
 6. [Approved Lab Pool KPI Dashboard and Analytics](url)
 7. [Automation and Digital Governance](url)
 8. [Appendix, ISO IEC 17025 Reference, Assessment Checklist, Risk Scorecard Design Template, CAPA Template](url)
