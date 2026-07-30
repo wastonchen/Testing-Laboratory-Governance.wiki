@@ -1,4 +1,4 @@
-This is one of the strongest modules because it shows you know how to respond when something goes wrong. 
+This is one of the strongest modules because it shows you know how to respond when something goes wrong.  Routine periodic risk rating and early warning are managed under M4. This page covers only formal incident investigation after confirmed non-conformance.
 ## ** Overview**
 This module defines the end-to-end governance workflow for non-compliance incidents associated with third-party TIC laboratories. It covers incident classification, trigger conditions, formal investigation methodology, standardized CAPA requirements, temporary suspension, recovery audit, and permanent termination criteria.
 
