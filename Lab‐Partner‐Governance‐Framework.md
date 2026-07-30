@@ -12,16 +12,21 @@ Technical communication,
 
 
 Laboratory Partner Governance Framework
-
+0, Biz Need, Partener Strategy
 1. Partner Qualification
+2, Test Lab Onboarding
 > ISO/IEC 17025 Assessment
 > Technical Capability
 > Capacity Assessment
 > Business Due Diligence
-2. Partner Onboarding
-3. Performance Monitoring
+3. Performance Management
 4. Risk Monitoring
-5. Event Investigation
-6. CAPA
-7. Suspension & Recovery Decision Board
-8. Approved Lab Pool Scorecard
+5. Event Investigation and CAPA,Suspension & Recovery Decision Board
+6. Approved Lab Pool KPI Dashboard and Analytics
+7. Automation and Digital Governance
+8. Appendix, ISO IEC 17025 Reference, Assessment Checklist, Risk Scorecard Design Template, CAPA Template
+
+
+
+<img width="617" height="654" alt="image" src="https://github.com/user-attachments/assets/ef7ca372-f4da-4986-9626-f48409186687" />
+
