@@ -20,7 +20,7 @@ Technical communication,
 > Business Due Diligence
 2. [Test Lab Onboarding](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M2-%E2%80%93-Partner-Onboarding)
 3. [Performance Management](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M3-%E2%80%93-Performance-Management)
-4. [Risk Monitoring](url)
+4. [Risk Monitoring](https://github.com/wastonchen/Testing-Laboratory-Governance/wiki/M4-%E2%80%93-Risk-Monitoring)
 5. [Event Investigation and CAPA,Suspension & Recovery Decision Board](url)
 6. [Approved Lab Pool KPI Dashboard and Analytics](url)
 7. [Automation and Digital Governance](url)
