@@ -1,4 +1,13 @@
 This is one of the strongest modules because it shows you know how to respond when something goes wrong.  Routine periodic risk rating and early warning are managed under M4. This page covers only formal incident investigation after confirmed non-conformance.
+
+This module governs formal incident management for confirmed material non-conformance, integrity risks and safety-related laboratory violations.
+Scenarios requiring escalation to M5 include:
+Confirmed report falsification, sample fraud, unapproved subcontracting and other integrity violations
+Failed blind testing that casts doubt on test report validity
+Ineffective corrective actions following M4 early warning & probation oversight
+Recurring significant non-conformances
+Regulatory notifications, product recalls or formal seller complaints linked to laboratory testing failures
+
 ## ** Overview**
 This module defines the end-to-end governance workflow for non-compliance incidents associated with third-party TIC laboratories. It covers incident classification, trigger conditions, formal investigation methodology, standardized CAPA requirements, temporary suspension, recovery audit, and permanent termination criteria.
 
