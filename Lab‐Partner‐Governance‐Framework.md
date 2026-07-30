@@ -32,9 +32,11 @@ Technical communication,
 
 
 Global Testing Laboratory Partner Governance Framework｜Overview
+
 1. Framework Purpose
 This open governance framework provides a risk-based, end-to-end lifecycle management standard for third-party Testing, Inspection, and Certification (TIC) laboratory partners. It standardizes qualification, onboarding, ongoing surveillance, performance tracking, risk early warning, incident investigation, CAPA enforcement, and data analytics.
 The core goal is to improve test reliability, protect product safety, ensure report integrity, and build a scalable, auditable, and repeatable TIC partner governance system for cross-border e-commerce compliance scenarios.
+
 2. End-to-End Governance Lifecycle (Core Flow)
 This framework strictly separates prevention (proactive), routine monitoring, and incident response (reactive) to avoid ambiguous authority and overlapping processes.
 Lifecycle Flow Diagram
@@ -51,6 +53,7 @@ Material Violation / Failed Warning Intervention → Escalate to M5 Formal Incid
 M5 Investigation, CAPA, Suspension, Recovery or Termination Decision
 ↓ (Case Closed)
 Return to M4 Routine Risk Monitoring
+
 3. Module Boundary & Responsibility Definition (M1–M7)
 M0 – Business Need & Partner Strategy
 Define business requirements, TIC network expansion strategy, regional lab layout planning, and partner tiering strategy based on product categories and compliance risks.
@@ -80,11 +83,13 @@ M6 – KPI Dashboard & Analytics
 Centralizes all governance data from M1/M4/M5, visualizes lab risk distribution, performance trends, ongoing warnings, probation labs, and incident closure status, supporting leadership regular review and strategic adjustment.
 M7 – Automation & Digital Governance
 Define digital workflow optimization, automated form circulation, intelligent verification rules, and systematic governance capability construction to reduce manual governance costs.
+
 4. Core Framework Design Philosophy
 - Clear layered governance: Separate entry access (M1), daily operation (M3), proactive risk prevention (M4), and incident punishment (M5)
 - Dual risk control mechanism: Pre-warning by quantitative scoring + post-incident closed-loop disposal
 - Auditable & repeatable: All judgment standards are standardized, avoiding subjective management
 - Scalable for global TIC network: Adaptable to cross-border e-commerce multi-region and multi-standard compliance scenarios
+
 5. Cross-Module Reference Rule
 M1 = One-time entry evaluation
 M4 = Whole-lifecycle proactive risk monitoring & early warning
