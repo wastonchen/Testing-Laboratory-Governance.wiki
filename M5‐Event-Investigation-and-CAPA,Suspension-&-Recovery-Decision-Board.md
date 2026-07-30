@@ -26,4 +26,4 @@ Probation
 
 Suspend
 
-Remove
+Remove/Offboarding & Termination
