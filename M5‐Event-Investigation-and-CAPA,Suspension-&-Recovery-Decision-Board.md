@@ -106,3 +106,27 @@ Incident Investigation Report Template
 CAPA Response Template
 Suspension Notice Template
 Recovery Audit Checklist
+
+case studies
+For example:
+
+Case Study 001
+Scenario
+
+"Approved laboratory lost CNAS accreditation."
+
+Problem
+
+The laboratory issued 500 reports in the previous 6 months.
+
+Investigation
+
+Check:
+
+affected standards
+affected products
+validity of reports
+Decision
+Suspend new testing
+Review historical reports
+Require CAPA
